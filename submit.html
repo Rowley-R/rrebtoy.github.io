@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit your best catch to Fish Finder for a chance to be featured as Catch of the Month.">
+    <title>Submit Your Catch | Fish Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1> Fish Finder</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="discussions.html">Discussions</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="submit.html">Submit</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section class="intro">
+                <h2>Submit Your Catch</h2>
+                <p>
+                    Caught something you're proud of? Fill out the form below to enter it for Catch of the Month.
+                    At the end of each month, we pick one winner and feature their fish on the home page.
+                </p>
+            </section>
+            <section class="rules">
+                <h2>Contest Rules</h2>
+                <ul class="rule-list">
+                    <li>The fish must have been caught during the current month.</li>
+                    <li>Include a clear photo of you with the fish.</li>
+                    <li>All fish must be caught legally and released when required.</li>
+                    <li>One entry per angler per month.</li>
+                </ul>
+            </section>
+            <section class="new-thread">
+                <h2>Entry Form</h2>
+                <form action="#">
+                    <label for="angler-name">Your Name</label>
+                    <input type="text" id="angler-name" name="name" required>
+
+                    <label for="angler-email">Email</label>
+                    <input type="email" id="angler-email" name="email" required>
+
+                    <label for="species">Species</label>
+                    <select id="species" name="species">
+                        <option>Largemouth Bass</option>
+                        <option>Smallmouth Bass</option>
+                        <option>Striped Bass</option>
+                        <option>Crappie</option>
+                        <option>Catfish</option>
+                        <option>Trout</option>
+                        <option>Other</option>
+                    </select>
+                    <label for="weight">Weight (lbs)</label>
+                    <input type="number" id="weight" name="weight" min="0" step="0.1">
+
+                    <label for="catch-date">Date Caught</label>
+                    <input type="date" id="catch-date" name="date">
+
+                    <label for="location">Lake or Location</label>
+                    <input type="text" id="location" name="location" placeholder="e.g. Saguaro Lake">
+
+                    <label for="photo">Photo</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+
+                    <label for="story">Tell Us the Story</label>
+                    <textarea id="story" name="story" rows="5" placeholder="What did you catch it on? How long was the fight?"></textarea>
+
+                    <button type="submit" class="submit-button">Submit Entry</button>
+                </form>
+            </section>
+            <section class="host-event">
+                <h2>Need Help?</h2>
+                <p>
+                    Having trouble with your entry? Email us at <a href="mailto:rrebtoy@asu.edu">rrebtoy@asu.edu</a> and we'll get back to you.
+                </p>
+            </section>
+        </main>
+        <footer>
+            <p> Follow Fish Finder</p>
+            <ul>
+                <li><a href="https://twitter.com">Twitter</a></li>
+                <li><a href="https://youtube.com">Youtube</a></li>
+                <li><a href="https://instagram.com">Instagram</a></li>
+                <li><a href="https://reddit.com">Reddit</a></li>
+            </ul>
+            <p class="contact">Questions? Email us at <a href="mailto:rrebtoy@asu.edu">rrebtoy@asu.edu</a></p>
+        </footer>
+    </div>
+</body>
+</html>

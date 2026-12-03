@@ -127,7 +127,6 @@ footer a{
 footer a:hover{
     border-bottom-color: var(--accept);
 }
-/*shared section styles between events and discussions*/
 main section{
     margin-bottom: 20px;
 }
@@ -144,7 +143,6 @@ main section{
     color: var(--text);
     font-weight: bold;
 }
-/*events*/
 .event-card{
     display: flex;
     padding: 15px;
@@ -282,4 +280,58 @@ main section{
 }
 .new-thread .submit-button{
     margin: 15px auto 0;
+}
+footer .contact{
+    margin: 15px 0 0;
+    font-size: 16px;
+}
+.video-feature video{
+    display: block;
+    width: 100%;
+    background-color: var(--text);
+    border: 2px solid var(--text);
+    border-top: none;
+}
+.video-feature p{
+    margin: 0;
+    padding: 15px;
+    background-color: var(--secondary);
+    border: 2px solid var(--text);
+    border-top: none;
+    line-height: 1.6;
+}
+.video-feature a{
+    color: var(--text);
+    font-weight: bold;
+}
+.spot-map img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--text);
+    border-top: none;
+}
+.spot-card{
+    padding: 15px;
+    background-color: var(--secondary);
+    border: 2px solid var(--text);
+    border-top: none;
+}
+.spot-card h3{
+    margin: 0 0 5px;
+}
+.spot-card p{
+    margin: 0 0 8px;
+    line-height: 1.5;
+}
+.spot-meta{
+    font-style: italic;
+}
+.rule-list{
+    margin: 0;
+    padding: 15px 15px 15px 40px;
+    background-color: var(--secondary);
+    border: 2px solid var(--text);
+    border-top: none;
+    line-height: 1.8;
 }
