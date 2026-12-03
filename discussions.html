@@ -65,14 +65,17 @@
             </section>
             <section class="new-thread">
                 <h2>Start a New Thread</h2>
-                <form>
+                <form action="#">
+                    <label for="thread-name">Your Name</label>
+                    <input type="text" id="thread-name" name="name" placeholder="Angler name" required>
+
                     <label for="thread-title">Title</label>
                     <input type="text" id="thread-title" name="title" placeholder="What do you want to talk about?">
 
                     <label for="thread-category">Category</label>
                     <select id="thread-category" name="category">
                         <option>Fishing Reports</option>
-                        <option>Gear &amp; Tackle</option>
+                        <option>Gear and Tackle</option>
                         <option>Techniques</option>
                         <option>Beginners Corner</option>
                     </select>
@@ -92,6 +95,7 @@
                 <li><a href="https://instagram.com">Instagram</a></li>
                 <li><a href="https://reddit.com">Reddit</a></li>
             </ul>
+            <p class="contact">Questions? Send an email to <a href="mailto:rrebtoy@asu.edu">rrebtoy@asu.edu</a></p>
         </footer>
     </div>
 </body>
