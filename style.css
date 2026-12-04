@@ -125,7 +125,7 @@ footer a{
 
 }
 footer a:hover{
-    border-bottom-color: var(--accept);
+    border-bottom-color: var(--accent);
 }
 main section{
     margin-bottom: 20px;
